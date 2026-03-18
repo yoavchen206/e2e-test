@@ -1,0 +1,623 @@
+import type { NewInspirationItem } from '../schema/inspiration';
+
+// ============================================================
+// Inspiration Items Seed Data — 50 curated items
+// Image / thumbnail URLs point to Cloudflare R2 CDN (replace
+// with real assets before production deploy).
+// ============================================================
+
+const CDN = 'https://cdn.resumeapp.com/inspiration';
+
+export const INSPIRATION_SEEDS: NewInspirationItem[] = [
+  // ---- TECH (12 items) ----
+  {
+    title: 'Clean Two-Column Tech Resume',
+    description:
+      'A crisp two-column layout optimized for ATS parsing. Left sidebar carries skills and education; main column showcases impact-driven experience bullets.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-01.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-01.webp`,
+    closestTemplateId: 'T02',
+    tags: ['minimal', 'ats-friendly', 'engineering', 'two-column'],
+    isPublished: true,
+    sortOrder: 1,
+  },
+  {
+    title: 'Senior SWE Minimal',
+    description:
+      'Single-column, dense-but-readable layout for senior engineers. Emphasizes scope and quantified impact with clean typographic hierarchy.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-02.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-02.webp`,
+    closestTemplateId: 'T06',
+    tags: ['minimal', 'senior', 'engineering', 'compact'],
+    isPublished: true,
+    sortOrder: 2,
+  },
+  {
+    title: 'Full-Stack Developer Portfolio Style',
+    description:
+      'Hybrid resume that leads with a curated projects section before experience. Ideal for developers who want their GitHub-worthy work front and center.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-03.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-03.webp`,
+    closestTemplateId: 'T08',
+    tags: ['portfolio', 'full-stack', 'projects-first', 'developer'],
+    isPublished: true,
+    sortOrder: 3,
+  },
+  {
+    title: 'Data Scientist Dark Sidebar',
+    description:
+      'Dark left sidebar with a skills taxonomy and tool proficiency section. Main column features ML project outcomes and measurable model improvements.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-04.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-04.webp`,
+    closestTemplateId: 'T02',
+    tags: ['data-science', 'ML', 'sidebar', 'python', 'analytics'],
+    isPublished: true,
+    sortOrder: 4,
+  },
+  {
+    title: 'Cloud / DevOps Engineer',
+    description:
+      'Clean single-column with certification badges section. Highlights infrastructure-at-scale experience and tool ecosystem mastery.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-05.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-05.webp`,
+    closestTemplateId: 'T01',
+    tags: ['devops', 'cloud', 'aws', 'kubernetes', 'certifications'],
+    isPublished: true,
+    sortOrder: 5,
+  },
+  {
+    title: 'Mobile Developer (iOS / Android)',
+    description:
+      'Projects grid layout showcasing app screenshots and download stats. Two-column format with tech stack sidebar.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-06.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-06.webp`,
+    closestTemplateId: 'T08',
+    tags: ['mobile', 'ios', 'android', 'app-store', 'react-native'],
+    isPublished: true,
+    sortOrder: 6,
+  },
+  {
+    title: 'Cybersecurity Analyst',
+    description:
+      'Authoritative single-column resume featuring certifications prominently (CISSP, CEH). Structured skills matrix separates offensive and defensive tooling.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-07.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-07.webp`,
+    closestTemplateId: 'T01',
+    tags: ['security', 'cybersecurity', 'certifications', 'infosec'],
+    isPublished: true,
+    sortOrder: 7,
+  },
+  {
+    title: 'AI / ML Research Resume',
+    description:
+      'Academic-meets-industry format. Publications section alongside production ML deployment experience. Ideal for researcher transitioning to industry.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-08.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-08.webp`,
+    closestTemplateId: 'T04',
+    tags: ['AI', 'ML', 'research', 'publications', 'deep-learning'],
+    isPublished: true,
+    sortOrder: 8,
+  },
+  {
+    title: 'Frontend Engineer — Colorful',
+    description:
+      'Bold accent-color header with a playful-yet-professional feel. Features an above-the-fold summary that reads like a personal brand statement.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-09.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-09.webp`,
+    closestTemplateId: 'T03',
+    tags: ['frontend', 'ui', 'react', 'colorful', 'modern'],
+    isPublished: true,
+    sortOrder: 9,
+  },
+  {
+    title: 'Backend / Systems Engineer',
+    description:
+      'Ultra-compact layout maximizing content density. Perfect for engineers with 10+ years of experience that needs to fit on two pages.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-10.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-10.webp`,
+    closestTemplateId: 'T06',
+    tags: ['backend', 'systems', 'compact', 'senior', 'infrastructure'],
+    isPublished: true,
+    sortOrder: 10,
+  },
+  {
+    title: 'Intern / New-Grad SWE',
+    description:
+      'Education-first layout that elevates coursework, hackathon projects, and internship experience. Great for first-job seekers without extensive work history.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-11.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-11.webp`,
+    closestTemplateId: 'T01',
+    tags: ['entry-level', 'new-grad', 'intern', 'student', 'projects-first'],
+    isPublished: true,
+    sortOrder: 11,
+  },
+  {
+    title: 'Engineering Manager',
+    description:
+      'Leadership-focused layout that highlights team size, cross-functional impact, and strategic initiatives alongside technical depth.',
+    category: 'tech',
+    imageUrl: `${CDN}/full/tech-12.webp`,
+    thumbnailUrl: `${CDN}/thumb/tech-12.webp`,
+    closestTemplateId: 'T04',
+    tags: ['management', 'leadership', 'engineering-manager', 'senior'],
+    isPublished: true,
+    sortOrder: 12,
+  },
+
+  // ---- DESIGN (9 items) ----
+  {
+    title: 'UX Designer Portfolio Resume',
+    description:
+      'Case-study driven layout with space to describe design process, tools used, and measurable user outcomes. Pairs perfectly with an online portfolio link.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-01.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-01.webp`,
+    closestTemplateId: 'T08',
+    tags: ['ux', 'portfolio', 'case-study', 'product-design', 'figma'],
+    isPublished: true,
+    sortOrder: 1,
+  },
+  {
+    title: 'Graphic Designer — Bold Accent',
+    description:
+      'Vibrant accent colors and a full-bleed header. Skills section uses visual rating bars. Best for designers who want their resume to double as a design artifact.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-02.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-02.webp`,
+    closestTemplateId: 'T03',
+    tags: ['graphic-design', 'brand', 'visual', 'colorful', 'creative'],
+    isPublished: true,
+    sortOrder: 2,
+  },
+  {
+    title: 'Motion Designer Minimal',
+    description:
+      'Clean, type-forward resume with a muted palette. Showcases reel link prominently. Ideal for motion designers who let the work speak.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-03.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-03.webp`,
+    closestTemplateId: 'T01',
+    tags: ['motion', 'animation', 'video', 'minimal', 'after-effects'],
+    isPublished: true,
+    sortOrder: 3,
+  },
+  {
+    title: 'Brand Strategist',
+    description:
+      'Two-column layout that separates brand / marketing skills from campaign experience. Highlights brand equity and audience growth metrics.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-04.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-04.webp`,
+    closestTemplateId: 'T02',
+    tags: ['branding', 'strategy', 'marketing', 'two-column'],
+    isPublished: true,
+    sortOrder: 4,
+  },
+  {
+    title: 'UI Designer — Dark Theme',
+    description:
+      'Dark-background header with a crisp white content area. Showcases tools, frameworks, and design-system contributions prominently.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-05.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-05.webp`,
+    closestTemplateId: 'T05',
+    tags: ['ui', 'design-system', 'dark-theme', 'figma', 'components'],
+    isPublished: true,
+    sortOrder: 5,
+  },
+  {
+    title: 'Interior Designer',
+    description:
+      'Elegant, warm-palette layout with project photography placeholders. Perfect for interior designers presenting a client list and notable projects.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-06.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-06.webp`,
+    closestTemplateId: 'T07',
+    tags: ['interior-design', 'warm', 'elegant', 'client-work'],
+    isPublished: true,
+    sortOrder: 6,
+  },
+  {
+    title: 'Product Designer (IC to Staff)',
+    description:
+      'Structured narrative showing progression from IC to Staff Designer. Emphasizes cross-functional leadership, design ops, and system impact.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-07.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-07.webp`,
+    closestTemplateId: 'T04',
+    tags: ['product-design', 'staff', 'leadership', 'systems', 'progression'],
+    isPublished: true,
+    sortOrder: 7,
+  },
+  {
+    title: 'Creative Director',
+    description:
+      'Executive-style format adapted for creatives. Big typography, high-level achievements, and a curated awards/recognition section.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-08.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-08.webp`,
+    closestTemplateId: 'T04',
+    tags: ['creative-director', 'executive', 'awards', 'leadership'],
+    isPublished: true,
+    sortOrder: 8,
+  },
+  {
+    title: '3D / Game Artist',
+    description:
+      'Portfolio-hybrid layout that showcases shipped titles and tools (Blender, Maya, Unreal) in a game-industry-friendly format.',
+    category: 'design',
+    imageUrl: `${CDN}/full/design-09.webp`,
+    thumbnailUrl: `${CDN}/thumb/design-09.webp`,
+    closestTemplateId: 'T08',
+    tags: ['3d', 'game-art', 'blender', 'unreal', 'shipped-titles'],
+    isPublished: true,
+    sortOrder: 9,
+  },
+
+  // ---- BUSINESS (8 items) ----
+  {
+    title: 'MBA Graduate — Strategy',
+    description:
+      'Post-MBA format that leads with a strong summary statement and MBA credential. Experience bullets focus on P&L ownership and strategic impact.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-01.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-01.webp`,
+    closestTemplateId: 'T04',
+    tags: ['MBA', 'strategy', 'executive', 'finance', 'p&l'],
+    isPublished: true,
+    sortOrder: 1,
+  },
+  {
+    title: 'Product Manager — B2B SaaS',
+    description:
+      'PM-specific layout that structures experience around shipped features, ARR impact, and cross-functional stakeholder management.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-02.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-02.webp`,
+    closestTemplateId: 'T03',
+    tags: ['product-manager', 'saas', 'b2b', 'roadmap', 'metrics'],
+    isPublished: true,
+    sortOrder: 2,
+  },
+  {
+    title: 'Sales Director',
+    description:
+      'Revenue-first format with quota attainment, team size, and deal size prominently featured. Two-column layout keeps metrics scannable.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-03.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-03.webp`,
+    closestTemplateId: 'T02',
+    tags: ['sales', 'revenue', 'quota', 'director', 'enterprise'],
+    isPublished: true,
+    sortOrder: 3,
+  },
+  {
+    title: 'Marketing Manager — Growth',
+    description:
+      'Growth-marketing format featuring channel-specific results (CAC, ROAS, MQL). Skills sidebar covers the modern martech stack.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-04.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-04.webp`,
+    closestTemplateId: 'T02',
+    tags: ['marketing', 'growth', 'digital', 'analytics', 'performance'],
+    isPublished: true,
+    sortOrder: 4,
+  },
+  {
+    title: 'Operations Manager',
+    description:
+      'Process-improvement-focused resume. Experience bullets are structured around operational efficiency gains, cost savings, and team scaling.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-05.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-05.webp`,
+    closestTemplateId: 'T01',
+    tags: ['operations', 'process', 'efficiency', 'lean', 'management'],
+    isPublished: true,
+    sortOrder: 5,
+  },
+  {
+    title: 'Startup Founder / Operator',
+    description:
+      'Founder resume that presents company-building as career experience. Highlights fundraising, team growth, and traction metrics authentically.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-06.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-06.webp`,
+    closestTemplateId: 'T03',
+    tags: ['founder', 'startup', 'fundraising', 'operator', 'entrepreneur'],
+    isPublished: true,
+    sortOrder: 6,
+  },
+  {
+    title: 'Business Analyst',
+    description:
+      'Clean two-column format with an emphasis on analytical tools, stakeholder management, and requirements definition for digital projects.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-07.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-07.webp`,
+    closestTemplateId: 'T02',
+    tags: ['business-analyst', 'requirements', 'sql', 'tableau', 'agile'],
+    isPublished: true,
+    sortOrder: 7,
+  },
+  {
+    title: 'HR Business Partner',
+    description:
+      'People-focused resume that emphasizes org transformation, talent strategy, DEIB initiatives, and employee engagement impact.',
+    category: 'business',
+    imageUrl: `${CDN}/full/biz-08.webp`,
+    thumbnailUrl: `${CDN}/thumb/biz-08.webp`,
+    closestTemplateId: 'T01',
+    tags: ['hr', 'people-ops', 'talent', 'deib', 'hrbp'],
+    isPublished: true,
+    sortOrder: 8,
+  },
+
+  // ---- HEALTHCARE (6 items) ----
+  {
+    title: 'Registered Nurse — Clinical',
+    description:
+      'Clean, credential-forward layout. Certifications and licensure appear at the top below the name. Experience bullets follow STAR format.',
+    category: 'healthcare',
+    imageUrl: `${CDN}/full/health-01.webp`,
+    thumbnailUrl: `${CDN}/thumb/health-01.webp`,
+    closestTemplateId: 'T01',
+    tags: ['nursing', 'clinical', 'certifications', 'RN', 'patient-care'],
+    isPublished: true,
+    sortOrder: 1,
+  },
+  {
+    title: 'Physician / MD — Academic Medical',
+    description:
+      'Traditional academic medicine CV format with sections for publications, presentations, board certifications, and research appointments.',
+    category: 'healthcare',
+    imageUrl: `${CDN}/full/health-02.webp`,
+    thumbnailUrl: `${CDN}/thumb/health-02.webp`,
+    closestTemplateId: 'T04',
+    tags: ['physician', 'MD', 'academic', 'publications', 'research'],
+    isPublished: true,
+    sortOrder: 2,
+  },
+  {
+    title: 'Physical Therapist',
+    description:
+      'Patient-outcomes-focused resume with emphasis on specializations, patient volume, and evidence-based practice contributions.',
+    category: 'healthcare',
+    imageUrl: `${CDN}/full/health-03.webp`,
+    thumbnailUrl: `${CDN}/thumb/health-03.webp`,
+    closestTemplateId: 'T07',
+    tags: ['physical-therapy', 'PT', 'musculoskeletal', 'outcomes', 'rehab'],
+    isPublished: true,
+    sortOrder: 3,
+  },
+  {
+    title: 'Healthcare Administrator',
+    description:
+      'Executive-style format for hospital or health system administrators. Metrics around budget, FTE management, and quality scores.',
+    category: 'healthcare',
+    imageUrl: `${CDN}/full/health-04.webp`,
+    thumbnailUrl: `${CDN}/thumb/health-04.webp`,
+    closestTemplateId: 'T04',
+    tags: ['healthcare-admin', 'hospital', 'budget', 'quality', 'executive'],
+    isPublished: true,
+    sortOrder: 4,
+  },
+  {
+    title: 'Mental Health Counselor',
+    description:
+      'Warm, trust-building layout that highlights therapeutic modalities, client populations served, and community outreach work.',
+    category: 'healthcare',
+    imageUrl: `${CDN}/full/health-05.webp`,
+    thumbnailUrl: `${CDN}/thumb/health-05.webp`,
+    closestTemplateId: 'T07',
+    tags: ['counseling', 'mental-health', 'therapy', 'LMFT', 'community'],
+    isPublished: true,
+    sortOrder: 5,
+  },
+  {
+    title: 'Pharmacist',
+    description:
+      'Clean, ATS-optimized format for retail and clinical pharmacists. Emphasizes certifications, medication management, and patient counseling metrics.',
+    category: 'healthcare',
+    imageUrl: `${CDN}/full/health-06.webp`,
+    thumbnailUrl: `${CDN}/thumb/health-06.webp`,
+    closestTemplateId: 'T01',
+    tags: ['pharmacist', 'PharmD', 'medication', 'clinical', 'certifications'],
+    isPublished: true,
+    sortOrder: 6,
+  },
+
+  // ---- CREATIVE (8 items) ----
+  {
+    title: 'Copywriter / Content Strategist',
+    description:
+      'Sample-first layout that links to published work directly from the resume. Skills section covers SEO, CMS platforms, and content operations.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-01.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-01.webp`,
+    closestTemplateId: 'T08',
+    tags: ['copywriting', 'content', 'seo', 'editorial', 'strategy'],
+    isPublished: true,
+    sortOrder: 1,
+  },
+  {
+    title: 'Photographer',
+    description:
+      'Portfolio-hybrid with a striking full-bleed header image area. Shows client work, publications, and exhibition history in an editorial-magazine style.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-02.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-02.webp`,
+    closestTemplateId: 'T08',
+    tags: ['photography', 'editorial', 'commercial', 'portfolio', 'clients'],
+    isPublished: true,
+    sortOrder: 2,
+  },
+  {
+    title: 'Video Producer',
+    description:
+      'Achievement-focused resume for broadcast and digital producers. Highlights viewership numbers, budget management, and award recognition.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-03.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-03.webp`,
+    closestTemplateId: 'T03',
+    tags: ['video', 'producer', 'broadcast', 'digital', 'awards'],
+    isPublished: true,
+    sortOrder: 3,
+  },
+  {
+    title: 'Musician / Audio Engineer',
+    description:
+      'Split layout: discography / notable releases on one side, technical audio skills and session credits on the other. Includes streaming stats.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-04.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-04.webp`,
+    closestTemplateId: 'T05',
+    tags: ['music', 'audio', 'producer', 'mixing', 'recording'],
+    isPublished: true,
+    sortOrder: 4,
+  },
+  {
+    title: 'Social Media Manager',
+    description:
+      'Metrics-heavy format with follower growth, engagement rates, and viral content highlights. Platform proficiency section covers the full social stack.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-05.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-05.webp`,
+    closestTemplateId: 'T02',
+    tags: ['social-media', 'content', 'community', 'tiktok', 'instagram'],
+    isPublished: true,
+    sortOrder: 5,
+  },
+  {
+    title: 'Illustrator / Comic Artist',
+    description:
+      'Creative-grid layout for illustrators. Project cards include work title, client, and medium. Ideal for editorial and publishing applications.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-06.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-06.webp`,
+    closestTemplateId: 'T05',
+    tags: ['illustration', 'comics', 'editorial', 'publishing', 'digital-art'],
+    isPublished: true,
+    sortOrder: 6,
+  },
+  {
+    title: 'Game Designer',
+    description:
+      'Shipped-titles-first layout for game designers. Each game entry shows genre, platform, and player count. Skills cover design tools and engines.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-07.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-07.webp`,
+    closestTemplateId: 'T08',
+    tags: ['game-design', 'unity', 'unreal', 'shipped', 'narrative'],
+    isPublished: true,
+    sortOrder: 7,
+  },
+  {
+    title: 'Fashion Designer',
+    description:
+      'Elegant minimal resume for fashion industry. Collections list, press features, and retail partner experience form the core structure.',
+    category: 'creative',
+    imageUrl: `${CDN}/full/creative-08.webp`,
+    thumbnailUrl: `${CDN}/thumb/creative-08.webp`,
+    closestTemplateId: 'T07',
+    tags: ['fashion', 'collections', 'runway', 'retail', 'atelier'],
+    isPublished: true,
+    sortOrder: 8,
+  },
+
+  // ---- FINANCE (7 items) ----
+  {
+    title: 'Investment Banking Analyst',
+    description:
+      'Traditional IB format: clean, conservative, and dense. Highlights deal experience, transaction sizes, and target school education credentials.',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-01.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-01.webp`,
+    closestTemplateId: 'T01',
+    tags: ['investment-banking', 'analyst', 'M&A', 'deal-experience', 'finance'],
+    isPublished: true,
+    sortOrder: 1,
+  },
+  {
+    title: 'Equity Research Associate',
+    description:
+      'Coverage-focused resume that highlights sectors, model types, and publication history. Bloomberg / FactSet proficiency prominently shown.',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-02.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-02.webp`,
+    closestTemplateId: 'T04',
+    tags: ['equity-research', 'research', 'modeling', 'CFA', 'buy-side'],
+    isPublished: true,
+    sortOrder: 2,
+  },
+  {
+    title: 'Financial Analyst — FP&A',
+    description:
+      'Budget and forecasting focused resume. Highlights variance analysis, scenario modeling, and exec-level reporting responsibilities.',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-03.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-03.webp`,
+    closestTemplateId: 'T01',
+    tags: ['fp&a', 'financial-analyst', 'forecasting', 'budget', 'excel'],
+    isPublished: true,
+    sortOrder: 3,
+  },
+  {
+    title: 'Private Equity Associate',
+    description:
+      'Deal-centric layout with portfolio company achievements and investment thesis experience. Education and CFA/CAIA listed prominently.',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-04.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-04.webp`,
+    closestTemplateId: 'T04',
+    tags: ['private-equity', 'PE', 'LBO', 'portfolio', 'investments'],
+    isPublished: true,
+    sortOrder: 4,
+  },
+  {
+    title: 'Accountant / CPA',
+    description:
+      'Traditional accounting format. Clearly positions CPA licensure and industry specialization. Client types and audit/tax mix shown for recruiting context.',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-05.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-05.webp`,
+    closestTemplateId: 'T01',
+    tags: ['accounting', 'CPA', 'audit', 'tax', 'big-four'],
+    isPublished: true,
+    sortOrder: 5,
+  },
+  {
+    title: 'FinTech Product Manager',
+    description:
+      'Hybrid format blending finance domain expertise with PM skills. Highlights regulatory navigation, API/payments products, and compliance work.',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-06.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-06.webp`,
+    closestTemplateId: 'T03',
+    tags: ['fintech', 'product-manager', 'payments', 'compliance', 'api'],
+    isPublished: true,
+    sortOrder: 6,
+  },
+  {
+    title: 'Risk Analyst',
+    description:
+      'Quantitative-skills-forward format for risk professionals. Covers market risk, credit risk, VaR, stress testing, and regulatory frameworks (Basel III).',
+    category: 'finance',
+    imageUrl: `${CDN}/full/finance-07.webp`,
+    thumbnailUrl: `${CDN}/thumb/finance-07.webp`,
+    closestTemplateId: 'T02',
+    tags: ['risk', 'quantitative', 'basel', 'var', 'stress-testing'],
+    isPublished: true,
+    sortOrder: 7,
+  },
+];

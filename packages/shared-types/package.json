@@ -1,0 +1,14 @@
+{
+  "name": "@resumeapp/shared-types",
+  "version": "1.0.0",
+  "description": "Shared TypeScript types for resumeapp (API + Mobile)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "dev": "tsc --project tsconfig.json --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
